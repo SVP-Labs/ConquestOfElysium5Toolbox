@@ -13,7 +13,7 @@ RUN npm run build
 # (see nginx.conf); the host's Docker log rotation and cleanup enforce the
 # retention the privacy page states. Base image pinned — a floating tag
 # once swapped behavior underneath us.
-FROM nginx:1.29-alpine
+FROM nginx:1.31.11-alpine
 # nginx-main.conf replaces the stock main config: its http-level `main`
 # access_log would otherwise log full X-Forwarded-For IPs alongside the
 # anonymised server-block log (same-level access_log directives accumulate).
